@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="space" cx=".5" cy=".9" r="1">
+      <stop offset="0" stop-color="#1d3d6b"/>
+      <stop offset=".6" stop-color="#0d1b36"/>
+      <stop offset="1" stop-color="#060c1c"/>
+    </radialGradient>
+    <radialGradient id="ocean" cx=".4" cy=".3" r=".8">
+      <stop offset="0" stop-color="#5cc3ec"/>
+      <stop offset="1" stop-color="#1b5fa3"/>
+    </radialGradient>
+    <radialGradient id="atmo" cx=".5" cy=".5" r=".5">
+      <stop offset=".86" stop-color="#7fd6ff" stop-opacity="0"/>
+      <stop offset=".93" stop-color="#9fe2ff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#9fe2ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="planet"><circle cx="800" cy="1180" r="620"/></clipPath>
+  </defs>
+  <rect width="1600" height="900" fill="url(#space)"/>
+  <!-- stars -->
+  <g fill="#fff">
+    <circle cx="90" cy="70" r="2"/><circle cx="210" cy="190" r="1.5"/><circle cx="330" cy="90" r="2.5"/><circle cx="460" cy="230" r="1.5"/>
+    <circle cx="590" cy="60" r="2"/><circle cx="720" cy="160" r="1.5"/><circle cx="880" cy="80" r="2"/><circle cx="1010" cy="200" r="1.5"/>
+    <circle cx="1130" cy="70" r="2.5"/><circle cx="1260" cy="180" r="1.5"/><circle cx="1390" cy="90" r="2"/><circle cx="1520" cy="220" r="1.5"/>
+    <circle cx="150" cy="330" r="1.5"/><circle cx="1450" cy="360" r="1.5"/><circle cx="60" cy="460" r="2"/><circle cx="1560" cy="480" r="2"/>
+  </g>
+  <!-- moon with a base -->
+  <g>
+    <circle cx="1380" cy="200" r="70" fill="#d9dde6"/>
+    <circle cx="1355" cy="180" r="14" fill="#c3c8d3"/><circle cx="1405" cy="230" r="10" fill="#c3c8d3"/>
+    <path d="M1360 138 a20 20 0 0 1 40 0z" fill="#9fe2ff"/>
+  </g>
+
+  <!-- Earth -->
+  <circle cx="800" cy="1180" r="660" fill="url(#atmo)"/>
+  <circle cx="800" cy="1180" r="620" fill="url(#ocean)"/>
+  <g clip-path="url(#planet)" fill="#5fbf6a">
+    <path d="M320 700 q80 -90 200 -60 q90 20 110 90 q20 80 -60 110 q-70 30 -130 -10 q-60 -40 -120 -10 q-40 -50 0 -120z"/>
+    <path d="M820 600 q120 -40 220 20 q60 40 40 100 q-30 60 -110 50 q-60 -10 -90 30 q-50 20 -80 -30 q-30 -70 20 -170z"/>
+    <path d="M1160 760 q60 -40 120 0 q40 40 0 80 q-60 30 -120 0z"/>
+    <path d="M560 850 q60 -30 100 10 q20 40 -30 60 q-60 10 -70 -70z"/>
+  </g>
+  <g clip-path="url(#planet)" fill="#3f9a52" opacity=".8">
+    <circle cx="420" cy="720" r="30"/><circle cx="930" cy="640" r="34"/><circle cx="1000" cy="690" r="22"/>
+  </g>
+  <!-- clouds on Earth -->
+  <g clip-path="url(#planet)" fill="#ffffff" opacity=".75">
+    <rect x="380" y="640" width="160" height="16" rx="8"/><rect x="700" y="700" width="200" height="16" rx="8"/><rect x="1080" y="700" width="140" height="14" rx="7"/><rect x="600" y="780" width="120" height="14" rx="7"/>
+  </g>
+  <!-- glowing planning network on Earth -->
+  <g clip-path="url(#planet)" stroke="#f5b942" stroke-width="3" fill="none" opacity=".9">
+    <path d="M440 700 L650 760 L920 650 L1210 780"/><path d="M650 760 L600 870"/><path d="M920 650 L800 820"/>
+  </g>
+  <g clip-path="url(#planet)" fill="#ffe08a">
+    <circle cx="440" cy="700" r="8"/><circle cx="650" cy="760" r="8"/><circle cx="920" cy="650" r="8"/><circle cx="1210" cy="780" r="8"/><circle cx="600" cy="870" r="8"/><circle cx="800" cy="820" r="8"/>
+  </g>
+
+  <!-- orbital ring -->
+  <ellipse cx="800" cy="560" rx="760" ry="120" fill="none" stroke="#9fe2ff" stroke-width="3" stroke-dasharray="10 14" opacity=".5"/>
+
+  <!-- space station -->
+  <g transform="translate(470 330)">
+    <circle r="110" fill="none" stroke="#e8eef6" stroke-width="22"/>
+    <circle r="110" fill="none" stroke="#9fb4cc" stroke-width="6" stroke-dasharray="20 24"/>
+    <g stroke="#cfd9e6" stroke-width="10"><line x1="-110" y1="0" x2="110" y2="0"/><line x1="0" y1="-110" x2="0" y2="110"/></g>
+    <circle r="34" fill="#f4f7fb"/>
+    <circle r="16" fill="#7fc7e8"/>
+    <g fill="#7fd08a"><rect x="-130" y="-12" width="20" height="24" rx="6"/><rect x="110" y="-12" width="20" height="24" rx="6"/><rect x="-12" y="-130" width="24" height="20" rx="6"/><rect x="-12" y="110" width="24" height="20" rx="6"/></g>
+    <!-- solar wings -->
+    <g fill="#2b4a7a" stroke="#7fc7e8" stroke-width="2">
+      <rect x="150" y="-30" width="120" height="60" rx="4"/><rect x="-270" y="-30" width="120" height="60" rx="4"/>
+    </g>
+    <g stroke="#cfd9e6" stroke-width="6"><line x1="130" y1="0" x2="150" y2="0"/><line x1="-130" y1="0" x2="-150" y2="0"/></g>
+  </g>
+
+  <!-- satellites -->
+  <g transform="translate(1150 420) rotate(-15)">
+    <rect x="-18" y="-14" width="36" height="28" rx="5" fill="#f4f7fb"/>
+    <rect x="-80" y="-10" width="56" height="20" fill="#2b4a7a"/><rect x="24" y="-10" width="56" height="20" fill="#2b4a7a"/>
+    <path d="M0 -14 l0 -18 m-10 0 a10 10 0 0 0 20 0" stroke="#f4f7fb" stroke-width="3" fill="none"/>
+  </g>
+  <g transform="translate(250 560) rotate(20) scale(.7)">
+    <rect x="-18" y="-14" width="36" height="28" rx="5" fill="#f4f7fb"/>
+    <rect x="-80" y="-10" width="56" height="20" fill="#2b4a7a"/><rect x="24" y="-10" width="56" height="20" fill="#2b4a7a"/>
+  </g>
+  <!-- data links -->
+  <g stroke="#f5b942" stroke-width="2" stroke-dasharray="6 8" opacity=".8" fill="none">
+    <path d="M470 440 L650 760"/><path d="M1150 420 L920 650"/><path d="M250 560 L440 700"/>
+  </g>
+  <!-- shuttle -->
+  <g transform="translate(980 260) rotate(-25)">
+    <path d="M0 0 q40 -20 90 0 q-50 20 -90 0z" fill="#f4f7fb"/>
+    <path d="M10 -2 l-14 -18 l18 10z M10 2 l-14 18 l18 -10z" fill="#e2675a"/>
+    <circle cx="62" cy="0" r="6" fill="#7fc7e8"/>
+    <path d="M0 0 l-40 -6 l0 12z" fill="#f5b942" opacity=".85"/>
+  </g>
+</svg>

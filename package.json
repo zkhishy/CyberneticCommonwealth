@@ -1,0 +1,16 @@
+{
+  "name": "cybernetic-commonwealth-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.ts && tsc -p site",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p site"
+  },
+  "dependencies": {
+    "markdown-it": "^15.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffcf9e"/>
+      <stop offset=".6" stop-color="#ffe9c7"/>
+      <stop offset="1" stop-color="#fff6e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1350" cy="160" r="70" fill="#fff1c1"/>
+  <!-- hills -->
+  <path d="M0 520 Q300 420 600 500 T1200 470 T1600 500 V900 H0Z" fill="#a9d79b"/>
+
+  <!-- terraced apartment block, left -->
+  <g>
+    <rect x="80" y="330" width="380" height="390" rx="16" fill="#f7efe1"/>
+    <g fill="#88c7e2">
+      <rect x="110" y="370" width="60" height="50" rx="8"/><rect x="200" y="370" width="60" height="50" rx="8"/><rect x="290" y="370" width="60" height="50" rx="8"/><rect x="380" y="370" width="50" height="50" rx="8"/>
+      <rect x="110" y="460" width="60" height="50" rx="8"/><rect x="200" y="460" width="60" height="50" rx="8"/><rect x="290" y="460" width="60" height="50" rx="8"/><rect x="380" y="460" width="50" height="50" rx="8"/>
+      <rect x="110" y="550" width="60" height="50" rx="8"/><rect x="200" y="550" width="60" height="50" rx="8"/><rect x="290" y="550" width="60" height="50" rx="8"/><rect x="380" y="550" width="50" height="50" rx="8"/>
+    </g>
+    <!-- balcony planters -->
+    <g fill="#4f9e5e">
+      <rect x="100" y="425" width="340" height="14" rx="7"/><rect x="100" y="515" width="340" height="14" rx="7"/><rect x="100" y="605" width="340" height="14" rx="7"/>
+    </g>
+    <g fill="#e2675a"><circle cx="130" cy="424" r="6"/><circle cx="250" cy="424" r="6"/><circle cx="350" cy="514" r="6"/><circle cx="170" cy="604" r="6"/><circle cx="400" cy="604" r="6"/></g>
+    <!-- roof garden + solar -->
+    <path d="M80 340 q40 -40 80 0 q40 -50 90 0 q40 -40 80 0 q40 -45 130 0z" fill="#3b8f4f"/>
+    <g transform="translate(300 280) skewX(-20)" fill="#2b4a7a"><rect width="70" height="34" rx="4"/><rect x="80" width="70" height="34" rx="4"/></g>
+    <rect x="230" y="640" width="70" height="80" rx="10" fill="#c98b5d"/>
+  </g>
+
+  <!-- round tower, middle -->
+  <g>
+    <rect x="560" y="200" width="200" height="520" rx="100" fill="#eef6f4"/>
+    <g fill="#88c7e2">
+      <rect x="600" y="260" width="120" height="30" rx="15"/><rect x="590" y="330" width="140" height="30" rx="15"/><rect x="585" y="400" width="150" height="30" rx="15"/>
+      <rect x="585" y="470" width="150" height="30" rx="15"/><rect x="585" y="540" width="150" height="30" rx="15"/><rect x="590" y="610" width="140" height="30" rx="15"/>
+    </g>
+    <g fill="#5fb070"><circle cx="660" cy="200" r="60"/><circle cx="610" cy="215" r="30"/><circle cx="710" cy="215" r="30"/></g>
+    <g fill="#4f9e5e"><rect x="570" y="300" width="20" height="12" rx="6"/><rect x="730" y="370" width="20" height="12" rx="6"/><rect x="570" y="440" width="20" height="12" rx="6"/><rect x="730" y="510" width="20" height="12" rx="6"/></g>
+  </g>
+
+  <!-- low homes, right -->
+  <g>
+    <rect x="860" y="470" width="300" height="250" rx="14" fill="#fbe3c3"/>
+    <path d="M840 480 L1010 370 L1180 480Z" fill="#4f9e5e"/>
+    <g transform="translate(930 395) skewX(-25)" fill="#2b4a7a"><rect width="50" height="28" rx="4"/><rect x="58" width="50" height="28" rx="4"/></g>
+    <g fill="#88c7e2"><rect x="890" y="520" width="70" height="60" rx="8"/><rect x="1060" y="520" width="70" height="60" rx="8"/></g>
+    <rect x="980" y="600" width="60" height="120" rx="10" fill="#c98b5d"/>
+    <rect x="1200" y="420" width="320" height="300" rx="14" fill="#e7f0fb"/>
+    <path d="M1180 430 q80 -70 180 -10 q80 -60 180 10z" fill="#3b8f4f"/>
+    <g fill="#88c7e2"><rect x="1230" y="460" width="70" height="60" rx="8"/><rect x="1320" y="460" width="70" height="60" rx="8"/><rect x="1410" y="460" width="70" height="60" rx="8"/><rect x="1230" y="560" width="70" height="60" rx="8"/><rect x="1410" y="560" width="70" height="60" rx="8"/></g>
+    <rect x="1325" y="600" width="60" height="120" rx="10" fill="#7d5ab8"/>
+  </g>
+
+  <!-- tram -->
+  <rect y="760" width="1600" height="16" fill="#9aa3ad"/>
+  <g stroke="#55606b" stroke-width="3"><line x1="0" y1="690" x2="1600" y2="690"/></g>
+  <g>
+    <line x1="760" y1="690" x2="780" y2="712" stroke="#55606b" stroke-width="4"/>
+    <rect x="600" y="710" width="420" height="58" rx="22" fill="#1f8a83"/>
+    <g fill="#d9f4ff"><rect x="625" y="722" width="60" height="24" rx="6"/><rect x="700" y="722" width="60" height="24" rx="6"/><rect x="775" y="722" width="60" height="24" rx="6"/><rect x="850" y="722" width="60" height="24" rx="6"/><rect x="925" y="722" width="70" height="24" rx="10"/></g>
+    <rect x="600" y="752" width="420" height="8" fill="#f5b942"/>
+    <g fill="#3c4c5c"><circle cx="660" cy="770" r="10"/><circle cx="960" cy="770" r="10"/></g>
+    <text x="810" y="706" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1f8a83">FREE TRANSIT</text>
+  </g>
+
+  <!-- gardens in front -->
+  <rect y="776" width="1600" height="124" fill="#6cbf6a"/>
+  <g fill="#3b8f4f">
+    <rect x="90" y="800" width="220" height="40" rx="10" fill="#8a5a3c"/>
+    <g><circle cx="120" cy="800" r="16"/><circle cx="160" cy="796" r="18"/><circle cx="200" cy="800" r="16"/><circle cx="240" cy="796" r="18"/><circle cx="280" cy="800" r="16"/></g>
+    <rect x="1290" y="800" width="220" height="40" rx="10" fill="#8a5a3c"/>
+    <g><circle cx="1320" cy="800" r="16"/><circle cx="1360" cy="796" r="18"/><circle cx="1400" cy="800" r="16"/><circle cx="1440" cy="796" r="18"/><circle cx="1480" cy="800" r="16"/></g>
+  </g>
+  <g fill="#e2675a"><circle cx="160" cy="790" r="6"/><circle cx="240" cy="790" r="6"/><circle cx="1360" cy="790" r="6"/><circle cx="1440" cy="790" r="6"/></g>
+  <!-- people gardening -->
+  <g transform="translate(380 820)"><rect x="-12" y="0" width="24" height="44" rx="12" fill="#5a7fe2"/><circle cy="-12" r="14" fill="#8a5a3c"/><rect x="10" y="10" width="6" height="40" fill="#6b4a2e" transform="rotate(25 13 30)"/></g>
+  <g transform="translate(1180 820)"><rect x="-12" y="0" width="24" height="44" rx="12" fill="#f5b942"/><circle cy="-12" r="14" fill="#f1c7a0"/></g>
+  <g transform="translate(1220 834)"><rect x="-9" y="0" width="18" height="30" rx="9" fill="#e2675a"/><circle cy="-9" r="10" fill="#f1c7a0"/></g>
+</svg>
